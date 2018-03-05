@@ -1,5 +1,3 @@
-# Welcome to Bug Bounty 101
-
 ## Introduction: Getting Started
 
 TO: Bug Bounty Hunters > Beginners and Beyond! 
